@@ -12,6 +12,7 @@ flask>=3.0
 # --- Para o cliente de teste ---
 requests>=2.31
 
+
 # # 1) cria e ativa um ambiente virtual
 # python3 -m venv .venv
 # source .venv/bin/activate
